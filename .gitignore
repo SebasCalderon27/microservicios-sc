@@ -1,0 +1,12 @@
+# Archivos compilados de Java y Go
+auth-api/target/
+orders-api/server
+orders-api/*.exe
+
+# Bases de datos locales sueltas (los datos viven en volúmenes Docker)
+*.db
+*.db-journal
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+{
+  "name": "products-api",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node --experimental-sqlite index.js"
+  }
+}
