@@ -8,4 +8,4 @@ FROM eclipse-temurin:17-jre-alpine
 WORKDIR /app
 COPY --from=build /app/target/auth-api-1.0.jar app.jar
 EXPOSE 8001
-CMD ["java", "-Xmx64m", "-jar", "app.jar"]
+CMD ["java", "-Xmx128m", "-jar", "app.jar"]
